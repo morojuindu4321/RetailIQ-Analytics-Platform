@@ -1,0 +1,6 @@
+{
+  "name": "RetailIQ",
+  "description": "Retail Sales & Customer Insights Analytics Platform for CSV ingestion, automated data cleaning, KPI monitoring, RFM segmentation, and SQLite-ready reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

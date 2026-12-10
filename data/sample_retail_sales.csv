@@ -1,0 +1,517 @@
+Order ID,Order Date,Customer ID,Product ID,Product Name,Category,Region,Quantity,Unit Price,Discount
+ORD-10001,2025-01-21,CUST-1004,PRD-105,Legacy USB-C Hub Gen1,Electronics,Asia-Pacific,2,49.00,0.10
+ORD-10002,2025-01-03,CUST-1022,PRD-203,LED Architect Desk Lamp,Home & Office,North America,2,89.00,0.05
+ORD-10002,2025-01-03,CUST-1022,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,2,142.00,0.00
+ORD-10003,2025-01-09,CUST-1038,PRD-305,Seasonal Linen Scarf,Apparel,North America,1,38.00,0.00
+ORD-10004,2025-01-11,CUST-1003,PRD-303,Stretch Chino Trousers,Apparel,North America,2,88.00,0.10
+ORD-10005,2025-01-18,CUST-1004,PRD-301,Merino Wool Crew Sweater,Apparel,Latin America,2,128.00,0.15
+ORD-10005,2025-01-18,CUST-1004,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Latin America,2,119.00,0.00
+ORD-10006,2025-01-10,CUST-1063,PRD-304,Canvas Utility Tote,Apparel,Asia-Pacific,1,54.00,0.05
+ORD-10007,2025-01-12,CUST-1011,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,2,32.00,0.05
+ORD-10008,2025-01-24,CUST-1008,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,2,119.00,0.00
+ORD-10009,2025-01-25,CUST-1033,PRD-302,All-Weather Commuter Jacket,Apparel,North America,1,215.00,0.00
+ORD-10009,2025-01-25,CUST-1033,PRD-304,Canvas Utility Tote,Apparel,North America,3,54.00,0.00
+ORD-10010,2025-01-13,CUST-1049,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,3,49.00,0.05
+ORD-10010,2025-01-13,CUST-1049,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,1,89.00,0.05
+ORD-10011,2025-01-05,CUST-1018,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,2,139.00,0.10
+ORD-10011,2025-01-05,CUST-1018,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,1,49.00,0.00
+ORD-10012,2025-01-17,CUST-1008,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,2,32.00,0.10
+ORD-10013,2025-01-09,CUST-1032,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,1,429.00,0.20
+ORD-10014,2025-01-09,CUST-1061,PRD-104,Mechanical Tactile Keyboard,Electronics,,3,139.00,0.00
+ORD-10015,2025-01-20,CUST-1006,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,2,142.00,0.05
+ORD-10015,2025-01-20,CUST-1006,PRD-101,ProBook 14 Laptop,Electronics,North America,1,1149.00,0.20
+ORD-10016,2025-01-08,CUST-1002,PRD-103,UltraWide 34 Monitor,Electronics,Asia-Pacific,2,549.00,0.10
+ORD-10017,2025-01-18,CUST-1032,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.05
+ORD-10018,2025-01-07,CUST-1055,PRD-301,Merino Wool Crew Sweater,Apparel,Asia-Pacific,1,128.00,0.10
+ORD-10019,01/17/2025,CUST-1015,PRD-101,ProBook 14 Laptop,Electronics,North America,2,1149.00,0.05
+ORD-10019,2025-01-17,CUST-1015,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,2,168.00,0.00
+ORD-10020,2025-01-02,CUST-1045,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,2,32.00,0.05
+ORD-10021,2025-01-19,CUST-1022,PRD-305,Seasonal Linen Scarf,Apparel,North America,1,38.00,0.00
+ORD-10022,2025-01-14,CUST-1012,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Asia-Pacific,1,119.00,0.10
+ORD-10022,2025-01-14,CUST-1012,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,1,139.00,0.00
+ORD-10023,2025-01-05,CUST-1013,PRD-103,UltraWide 34 Monitor,Electronics,North America,1,549.00,0.15
+ORD-10024,2025-01-02,CUST-1026,PRD-103,UltraWide 34 Monitor,Electronics,Europe,1,549.00,0.05
+ORD-10024,2025-01-02,CUST-1026,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,1,89.00,0.00
+ORD-10025,2025-01-13,CUST-1008,PRD-305,Seasonal Linen Scarf,Apparel,Asia-Pacific,2,38.00,0.10
+ORD-10026,2025-01-22,CUST-1030,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,2,279.00,0.05
+ORD-10027,2025-01-02,CUST-1002,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,1,142.00,0.20
+ORD-10028,2025-01-06,CUST-1002,PRD-304,Canvas Utility Tote,Apparel,North America,1,54.00,0.15
+ORD-10029,2025-01-20,CUST-1002,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,2,168.00,0.15
+ORD-10030,2025-01-23,CUST-1010,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.15
+ORD-10030,2025-01-23,CUST-1010,PRD-301,Merino Wool Crew Sweater,Apparel,North America,1,128.00,0.05
+ORD-10031,2025-02-04,CUST-1003,PRD-303,Stretch Chino Trousers,Apparel,North America,4,88.00,0.15
+ORD-10032,2025-02-06,CUST-1014,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,2,119.00,0.10
+ORD-10033,2025-02-22,CUST-1003,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,3,139.00,0.00
+ORD-10034,2025-02-07,CUST-1029,PRD-204,Classic Wooden Bookend Set,Home & Office,North America,2,34.00,0.00
+ORD-10035,2025-02-02,CUST-1003,PRD-101,ProBook 14 Laptop,Electronics,Europe,1,1149.00,0.00
+ORD-10036,2025-02-06,CUST-1031,PRD-101,ProBook 14 Laptop,Electronics,Europe,1,1149.00,0.15
+ORD-10037,2025-02-05,CUST-1020,PRD-105,Legacy USB-C Hub Gen1,Electronics,Asia-Pacific,1,49.00,0.00
+ORD-10038,2025-02-26,CUST-1061,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,1,32.00,0.00
+ORD-10039,2025-02-28,CUST-1012,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,5,89.00,0.10
+ORD-10039,2025-02-28,CUST-1012,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Europe,1,429.00,0.10
+ORD-10040,2025-02-14,CUST-1037,PRD-204,Classic Wooden Bookend Set,Home & Office,Asia-Pacific,1,34.00,0.10
+ORD-10041,2025-02-02,CUST-1045,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.10
+ORD-10042,2025-02-08,CUST-1001,PRD-103,UltraWide 34 Monitor,Electronics,North America,5,549.00,0.00
+ORD-10043,2025-02-13,CUST-1027,PRD-101,ProBook 14 Laptop,Electronics,Asia-Pacific,1,1149.00,0.20
+ORD-10044,2025-02-09,CUST-1002,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,1,215.00,0.20
+ORD-10045,2025-02-19,CUST-1006,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,4,142.00,0.05
+ORD-10046,2025-02-24,CUST-1031,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,4,32.00,0.05
+ORD-10047,2025-02-04,CUST-1030,PRD-305,Seasonal Linen Scarf,Apparel,North America,1,38.00,0.10
+ORD-10048,2025-02-07,CUST-1013,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Latin America,2,429.00,0.00
+ORD-10049,2025-02-01,CUST-1009,PRD-502,Insulated Hydration Flask,Sports & Outdoors,North America,2,42.00,0.05
+ORD-10050,2025-02-07,CUST-1018,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,2,429.00,0.00
+ORD-10051,2025-02-20,CUST-1010,PRD-504,Foam Recovery Roller,Sports & Outdoors,Asia-Pacific,1,32.00,0.10
+ORD-10052,2025-02-02,CUST-1008,PRD-103,UltraWide 34 Monitor,Electronics,Europe,1,549.00,0.15
+ORD-10053,2025-02-23,CUST-1028,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,2,119.00,0.15
+ORD-10054,2025-02-04,CUST-1033,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,
+ORD-10055,2025-02-04,CUST-1015,PRD-404,Glass Storage Canister Set,Kitchen & Living,Asia-Pacific,2,46.00,0.20
+ORD-10056,2025-02-20,CUST-1039,PRD-404,Glass Storage Canister Set,Kitchen & Living,Asia-Pacific,1,46.00,0.00
+ORD-10057,2025-02-15,CUST-1008,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,2,142.00,0.00
+ORD-10058,2025-02-23,CUST-1009,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.00
+ORD-10059,2025-03-05,CUST-1029,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.00
+ORD-10060,2025-03-13,CUST-1052,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,1,168.00,0.00
+ORD-10061,2025-03-25,CUST-1012,PRD-404,Glass Storage Canister Set,Kitchen & Living,Asia-Pacific,3,46.00,0.05
+ORD-10062,2025-03-08,CUST-1017,PRD-304,Canvas Utility Tote,Apparel,North America,1,54.00,0.10
+ORD-10063,2025-03-06,CUST-1042,PRD-404,Glass Storage Canister Set,Kitchen & Living,Latin America,1,46.00,0.00
+ORD-10064,2025-03-01,CUST-1003,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Europe,1,429.00,0.00
+ORD-10065,03/11/2025,CUST-1010,PRD-305,Seasonal Linen Scarf,Apparel,Asia-Pacific,1,38.00,0.00
+ORD-10066,2025-03-18,CUST-1002,PRD-103,UltraWide 34 Monitor,Electronics,Latin America,3,549.00,0.10
+ORD-10067,2025-03-08,CUST-1006,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,2,49.00,0.05
+ORD-10067,2025-03-08,CUST-1006,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,2,165.00,0.10
+ORD-10068,03/20/2025,CUST-1060,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,5,429.00,0.00
+ORD-10069,2025-03-10,CUST-1022,PRD-202,Standing Desk Frame Dual,Home & Office,Latin America,1,489.00,0.10
+ORD-10070,2025-03-04,CUST-1028,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,3,139.00,0.05
+ORD-10071,2025-03-18,CUST-1013,PRD-302,All-Weather Commuter Jacket,Apparel,North America,1,215.00,0.00
+ORD-10072,2025-03-14,CUST-1060,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,1,49.00,0.10
+ORD-10073,2025-03-09,CUST-1024,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Latin America,1,118.00,0.10
+ORD-10074,2025-03-28,CUST-1008,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Latin America,1,118.00,0.05
+ORD-10075,2025-03-13,CUST-1010,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,1,165.00,0.10
+ORD-10076,2025-03-20,CUST-1029,PRD-202,Standing Desk Frame Dual,Home & Office,North America,1,489.00,0.00
+ORD-10076,2025-03-20,CUST-1029,PRD-103,UltraWide 34 Monitor,Electronics,North America,1,549.00,0.05
+ORD-10077,2025-03-15,CUST-1036,PRD-203,LED Architect Desk Lamp,Home & Office,North America,1,89.00,0.05
+ORD-10078,2025-03-17,CUST-1010,PRD-303,Stretch Chino Trousers,Apparel,Latin America,2,88.00,0.00
+ORD-10079,2025-03-04,CUST-1030,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,1,429.00,0.10
+ORD-10080,2025-03-19,CUST-1062,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,3,139.00,0.00
+ORD-10081,2025-03-10,CUST-1001,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,2,279.00,0.10
+ORD-10082,2025-03-28,CUST-1031,PRD-301,Merino Wool Crew Sweater,Apparel,North America,1,128.00,0.00
+ORD-10082,2025-03-28,CUST-1031,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,1,165.00,0.15
+ORD-10083,2025-03-03,CUST-1012,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,1,279.00,0.10
+ORD-10084,2025-03-03,CUST-1065,PRD-502,Insulated Hydration Flask,Sports & Outdoors,North America,2,42.00,0.05
+ORD-10085,2025-03-13,CUST-1014,PRD-305,Seasonal Linen Scarf,Apparel,Europe,1,38.00,0.05
+ORD-10086,2025-03-24,CUST-1003,PRD-204,Classic Wooden Bookend Set,Home & Office,Asia-Pacific,2,34.00,0.00
+ORD-10087,2025-03-03,CUST-1005,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,1,165.00,0.00
+ORD-10088,2025-03-23,CUST-1045,PRD-204,Classic Wooden Bookend Set,Home & Office,North America,3,34.00,0.05
+ORD-10089,2025-03-07,CUST-1013,PRD-204,Classic Wooden Bookend Set,Home & Office,Europe,3,34.00,0.00
+ORD-10090,2025-03-10,CUST-1023,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Asia-Pacific,1,118.00,0.10
+ORD-10091,03/09/2025,CUST-1017,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,2,279.00,0.05
+ORD-10091,2025-03-09,CUST-1017,PRD-305,Seasonal Linen Scarf,Apparel,Europe,1,38.00,0.10
+ORD-10092,2025-03-19,CUST-1058,PRD-204,Classic Wooden Bookend Set,Home & Office,Latin America,2,34.00,0.10
+ORD-10093,2025-04-17,CUST-1026,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Latin America,2,168.00,0.05
+ORD-10093,2025-04-17,CUST-1026,PRD-305,Seasonal Linen Scarf,Apparel,Latin America,1,38.00,0.00
+ORD-10094,2025-04-28,CUST-1005,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,4,32.00,0.10
+ORD-10095,2025-04-15,CUST-1003,PRD-304,Canvas Utility Tote,Apparel,North America,3,54.00,0.00
+ORD-10095,2025-04-15,CUST-1003,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.00
+ORD-10096,2025-04-20,CUST-1032,PRD-202,,Home & Office,Europe,1,489.00,0.00
+ORD-10097,04/23/2025,CUST-1016,PRD-203,LED Architect Desk Lamp,Home & Office,North America,2,89.00,0.00
+ORD-10098,2025-04-14,CUST-1003,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Latin America,4,118.00,0.05
+ORD-10099,2025-04-23,CUST-1009,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Asia-Pacific,5,165.00,0.00
+ORD-10100,2025-04-13,CUST-1006,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,3,49.00,0.00
+ORD-10101,2025-04-14,CUST-1010,PRD-101,ProBook 14 Laptop,Electronics,Asia-Pacific,1,1149.00,0.00
+ORD-10102,2025-04-22,CUST-1017,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.10
+ORD-10103,2025-04-11,CUST-1047,PRD-304,Canvas Utility Tote,Apparel,Latin America,1,54.00,0.10
+ORD-10104,2025-04-24,CUST-1016,PRD-504,Foam Recovery Roller,Sports & Outdoors,Latin America,3,32.00,0.10
+ORD-10105,2025-04-02,CUST-1004,PRD-104,Mechanical Tactile Keyboard,Electronics,Latin America,3,139.00,0.00
+ORD-10106,2025-04-15,CUST-1001,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,1,49.00,0.10
+ORD-10107,2025-04-20,CUST-1028,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,3,32.00,0.00
+ORD-10108,2025-04-23,CUST-1049,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Europe,1,42.00,0.05
+ORD-10109,2025-04-08,CUST-1031,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,1,119.00,0.10
+ORD-10109,2025-04-08,CUST-1031,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.10
+ORD-10110,2025-04-12,CUST-1013,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,3,32.00,0.00
+ORD-10111,2025-04-28,CUST-1012,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,1,168.00,0.05
+ORD-10112,2025-04-09,CUST-1027,PRD-301,Merino Wool Crew Sweater,Apparel,Asia-Pacific,2,128.00,0.00
+ORD-10113,2025-04-12,CUST-1064,PRD-204,Classic Wooden Bookend Set,Home & Office,North America,1,34.00,0.00
+ORD-10114,04/28/2025,CUST-1016,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,1,168.00,0.10
+ORD-10115,2025-04-27,CUST-1026,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,3,32.00,0.20
+ORD-10116,2025-04-24,CUST-1017,PRD-203,LED Architect Desk Lamp,Home & Office,Latin America,2,89.00,0.00
+ORD-10117,2025-04-20,CUST-1008,PRD-504,Foam Recovery Roller,Sports & Outdoors,Asia-Pacific,3,32.00,0.05
+ORD-10118,2025-04-21,CUST-1002,PRD-303,Stretch Chino Trousers,Apparel,Asia-Pacific,1,88.00,0.00
+ORD-10118,2025-04-21,CUST-1002,PRD-105,Legacy USB-C Hub Gen1,Electronics,Asia-Pacific,1,49.00,0.00
+ORD-10119,2025-04-12,CUST-1019,PRD-204,Classic Wooden Bookend Set,Home & Office,Latin America,4,34.00,0.15
+ORD-10120,2025-04-10,CUST-1031,PRD-103,UltraWide 34 Monitor,Electronics,North America,3,549.00,0.00
+ORD-10120,2025-04-10,CUST-1031,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,2,49.00,0.00
+ORD-10121,2025-04-18,CUST-1011,PRD-404,Glass Storage Canister Set,Kitchen & Living,Asia-Pacific,1,46.00,0.10
+ORD-10121,2025-04-18,CUST-1011,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,2,139.00,0.10
+ORD-10122,2025-04-04,CUST-1027,PRD-404,Glass Storage Canister Set,Kitchen & Living,Europe,1,46.00,0.05
+ORD-10123,04/21/2025,CUST-1040,PRD-305,Seasonal Linen Scarf,Apparel,Latin America,1,38.00,0.00
+ORD-10124,2025-04-16,CUST-1004,PRD-304,Canvas Utility Tote,Apparel,North America,1,54.00,0.10
+ORD-10125,2025-04-18,CUST-1013,PRD-305,Seasonal Linen Scarf,Apparel,Asia-Pacific,1,38.00,0.05
+ORD-10125,2025-04-18,CUST-1013,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Asia-Pacific,5,119.00,0.00
+ORD-10126,2025-04-15,CUST-1014,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,1,32.00,0.15
+ORD-10127,2025-04-02,CUST-1012,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,2,118.00,0.05
+ORD-10127,2025-04-02,CUST-1012,PRD-103,UltraWide 34 Monitor,Electronics,North America,1,549.00,0.10
+ORD-10128,2025-05-05,CUST-1035,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.00
+ORD-10129,2025-05-11,CUST-1033,PRD-204,Classic Wooden Bookend Set,Home & Office,Asia-Pacific,3,34.00,0.00
+ORD-10130,2025-05-09,CUST-1036,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,1,49.00,0.10
+ORD-10131,2025-05-11,CUST-1001,PRD-305,Seasonal Linen Scarf,Apparel,North America,1,38.00,0.00
+ORD-10131,2025-05-11,CUST-1001,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.05
+ORD-10132,2025-05-08,,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,2,32.00,0.05
+ORD-10133,2025-05-02,CUST-1065,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,2,139.00,0.15
+ORD-10134,2025-05-03,CUST-1010,PRD-502,Insulated Hydration Flask,Sports & Outdoors,North America,2,42.00,0.10
+ORD-10134,2025-05-03,CUST-1010,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,2,119.00,0.00
+ORD-10135,2025-05-14,CUST-1003,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Asia-Pacific,3,119.00,0.05
+ORD-10136,2025-05-14,CUST-1015,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.10
+ORD-10137,2025-05-11,CUST-1027,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,1,165.00,0.00
+ORD-10137,2025-05-11,CUST-1027,PRD-103,UltraWide 34 Monitor,Electronics,North America,3,549.00,0.00
+ORD-10138,2025-05-02,CUST-1022,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.15
+ORD-10139,2025-05-14,CUST-1046,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Asia-Pacific,1,42.00,0.00
+ORD-10140,2025-05-05,CUST-1026,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.00
+ORD-10140,2025-05-05,CUST-1026,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.05
+ORD-10141,2025-05-20,CUST-1024,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,1,32.00,0.00
+ORD-10141,2025-05-20,CUST-1024,PRD-204,Classic Wooden Bookend Set,Home & Office,Europe,4,34.00,0.00
+ORD-10142,2025-05-05,CUST-1021,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.05
+ORD-10142,2025-05-05,CUST-1021,PRD-101,ProBook 14 Laptop,Electronics,North America,1,1149.00,0.00
+ORD-10143,2025-05-11,CUST-1033,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,1,279.00,0.05
+ORD-10143,2025-05-11,CUST-1033,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,1,49.00,0.10
+ORD-10144,2025-05-15,CUST-1012,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.00
+ORD-10145,2025-05-16,CUST-1019,PRD-502,Insulated Hydration Flask,Sports & Outdoors,North America,1,42.00,0.00
+ORD-10146,2025-05-25,CUST-1004,PRD-101,ProBook 14 Laptop,Electronics,North America,2,1149.00,0.00
+ORD-10147,2025-05-18,CUST-1029,PRD-303,Stretch Chino Trousers,Apparel,Europe,1,88.00,0.15
+ORD-10148,2025-05-01,CUST-1015,PRD-305,Seasonal Linen Scarf,Apparel,North America,2,38.00,0.10
+ORD-10149,2025-05-04,CUST-1012,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Latin America,3,42.00,0.15
+ORD-10149,2025-05-04,CUST-1012,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Latin America,3,118.00,0.00
+ORD-10150,2025-05-17,CUST-1003,PRD-203,LED Architect Desk Lamp,Home & Office,Asia-Pacific,1,89.00,0.00
+ORD-10151,2025-05-04,CUST-1019,PRD-303,Stretch Chino Trousers,Apparel,North America,2,88.00,0.10
+ORD-10152,2025-05-08,CUST-1003,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,1,49.00,0.20
+ORD-10152,2025-05-08,CUST-1003,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.05
+ORD-10153,2025-05-22,CUST-1055,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Europe,1,42.00,0.20
+ORD-10154,2025-05-15,CUST-1002,PRD-204,Classic Wooden Bookend Set,Home & Office,Europe,2,34.00,0.00
+ORD-10155,2025-05-15,CUST-1015,PRD-103,UltraWide 34 Monitor,Electronics,North America,2,549.00,0.20
+ORD-10156,2025-05-20,CUST-1018,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,1,279.00,0.10
+ORD-10157,2025-05-11,CUST-1023,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Europe,1,118.00,0.15
+ORD-10158,2025-05-23,CUST-1003,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Europe,2,118.00,0.00
+ORD-10158,2025-05-23,CUST-1003,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,1,142.00,0.00
+ORD-10159,2025-05-20,CUST-1002,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,1,215.00,0.10
+ORD-10160,2025-05-24,CUST-1044,PRD-105,Legacy USB-C Hub Gen1,Electronics,Latin America,1,49.00,0.05
+ORD-10161,2025-05-12,CUST-1009,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,2,49.00,0.15
+ORD-10162,2025-05-13,CUST-1025,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,1,32.00,0.10
+ORD-10162,2025-05-13,CUST-1025,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.00
+ORD-10163,2025-05-11,CUST-1058,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,1,49.00,0.00
+ORD-10164,2025-05-17,CUST-1032,PRD-102,NoiseCancel Studio Headphones,Electronics,Asia-Pacific,2,279.00,0.15
+ORD-10165,2025-06-20,CUST-1011,PRD-502,Insulated Hydration Flask,Sports & Outdoors,North America,3,42.00,0.00
+ORD-10166,2025-06-14,CUST-1011,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Asia-Pacific,1,42.00,0.10
+ORD-10167,2025-06-18,CUST-1007,PRD-202,Standing Desk Frame Dual,Home & Office,Latin America,1,489.00,0.15
+ORD-10168,2025-06-15,CUST-1032,PRD-305,Seasonal Linen Scarf,Apparel,Asia-Pacific,5,38.00,0.10
+ORD-10169,2025-06-05,CUST-1047,PRD-303,Stretch Chino Trousers,Apparel,North America,2,88.00,0.00
+ORD-10170,2025-06-28,CUST-1004,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.00
+ORD-10170,2025-06-28,CUST-1004,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,,142.00,0.05
+ORD-10171,06/01/2025,CUST-1012,PRD-304,Canvas Utility Tote,Apparel,North America,5,54.00,0.00
+ORD-10172,2025-06-04,CUST-1042,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,1,49.00,0.15
+ORD-10173,2025-06-27,CUST-1005,PRD-101,ProBook 14 Laptop,Electronics,Asia-Pacific,4,1149.00,0.00
+ORD-10174,2025-06-05,CUST-1020,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,3,139.00,0.00
+ORD-10175,2025-06-08,CUST-1013,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,3,139.00,0.05
+ORD-10176,2025-06-21,CUST-1018,PRD-305,Seasonal Linen Scarf,Apparel,North America,2,38.00,0.00
+ORD-10176,2025-06-21,CUST-1018,PRD-101,ProBook 14 Laptop,Electronics,North America,2,1149.00,0.00
+ORD-10177,2025-06-03,CUST-1059,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,2,142.00,0.00
+ORD-10178,2025-06-21,CUST-1012,PRD-303,Stretch Chino Trousers,Apparel,North America,3,88.00,0.00
+ORD-10179,2025-06-21,CUST-1003,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,1,49.00,0.05
+ORD-10180,2025-06-06,CUST-1041,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,2,165.00,0.10
+ORD-10181,2025-06-25,CUST-1057,PRD-202,Standing Desk Frame Dual,Home & Office,North America,1,489.00,0.00
+ORD-10181,06/25/2025,CUST-1057,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,3,279.00,0.05
+ORD-10182,2025-06-21,CUST-1006,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.00
+ORD-10183,2025-06-13,CUST-1031,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,2,429.00,0.05
+ORD-10184,2025-06-17,CUST-1008,PRD-305,Seasonal Linen Scarf,Apparel,North America,2,38.00,0.10
+ORD-10185,2025-06-11,CUST-1003,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,2,118.00,0.00
+ORD-10186,2025-06-12,CUST-1014,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Asia-Pacific,5,42.00,0.00
+ORD-10187,2025-06-02,CUST-1003,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,1,32.00,0.00
+ORD-10188,06/22/2025,CUST-1034,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.15
+ORD-10188,2025-06-22,CUST-1034,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.00
+ORD-10189,2025-06-15,CUST-1032,PRD-304,Canvas Utility Tote,Apparel,Europe,1,54.00,0.00
+ORD-10190,2025-06-01,CUST-1030,PRD-404,Glass Storage Canister Set,Kitchen & Living,Europe,1,46.00,0.10
+ORD-10191,2025-06-07,CUST-1065,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,1,165.00,0.00
+ORD-10192,2025-06-06,CUST-1051,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,2,32.00,0.10
+ORD-10192,2025-06-06,CUST-1051,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,1,215.00,0.00
+ORD-10193,2025-06-23,CUST-1055,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,1,142.00,0.20
+ORD-10194,2025-06-08,CUST-1035,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.20
+ORD-10195,2025-06-03,CUST-1002,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,2,165.00,0.10
+ORD-10196,2025-06-03,CUST-1004,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,2,118.00,0.00
+ORD-10196,2025-06-03,CUST-1004,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,2,32.00,0.05
+ORD-10197,2025-06-05,CUST-1013,PRD-104,Mechanical Tactile Keyboard,Electronics,Latin America,1,139.00,0.00
+ORD-10197,2025-06-05,CUST-1013,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Latin America,2,142.00,0.00
+ORD-10198,2025-06-10,CUST-1043,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.05
+ORD-10200,2025-07-20,CUST-1030,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,1,168.00,0.15
+ORD-10201,2025-07-21,CUST-1032,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,2,168.00,0.00
+ORD-10203,2025-07-15,CUST-1003,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,1,165.00,0.00
+ORD-10204,2025-07-28,CUST-1030,PRD-304,Canvas Utility Tote,Apparel,Asia-Pacific,1,54.00,0.00
+ORD-10206,2025-07-10,CUST-1058,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,3,429.00,0.15
+ORD-10207,2025-07-07,CUST-1032,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,3,165.00,0.05
+ORD-10208,invalid-date,CUST-1018,PRD-303,Stretch Chino Trousers,Apparel,Latin America,1,88.00,0.05
+ORD-10208,2025-07-13,CUST-1018,PRD-102,NoiseCancel Studio Headphones,Electronics,Latin America,2,279.00,0.05
+ORD-10209,2025-07-28,CUST-1004,PRD-303,Stretch Chino Trousers,Apparel,North America,3,88.00,0.00
+ORD-10210,2025-07-19,CUST-1021,PRD-304,Canvas Utility Tote,Apparel,North America,2,54.00,0.10
+ORD-10211,2025-07-20,CUST-1027,PRD-304,Canvas Utility Tote,Apparel,North America,1,54.00,0.20
+ORD-10212,2025-07-12,CUST-1032,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.00
+ORD-10213,2025-07-26,CUST-1016,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,1,142.00,0.15
+ORD-10214,2025-07-13,CUST-1064,PRD-302,All-Weather Commuter Jacket,Apparel,Asia-Pacific,2,215.00,0.05
+ORD-10216,2025-07-14,CUST-1022,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Asia-Pacific,1,119.00,0.05
+ORD-10217,2025-07-26,CUST-1061,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,2,279.00,0.00
+ORD-10218,2025-07-20,CUST-1033,PRD-203,LED Architect Desk Lamp,Home & Office,North America,1,89.00,0.15
+ORD-10219,2025-07-01,CUST-1014,PRD-202,Standing Desk Frame Dual,Home & Office,North America,1,489.00,0.10
+ORD-10220,2025-07-28,CUST-1044,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Asia-Pacific,1,142.00,0.00
+ORD-10223,2025-07-07,CUST-1059,PRD-301,Merino Wool Crew Sweater,Apparel,North America,3,128.00,0.10
+ORD-10225,2025-07-19,CUST-1027,PRD-303,Stretch Chino Trousers,Apparel,North America,5,88.00,0.10
+ORD-10226,2025-07-10,CUST-1059,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.05
+ORD-10227,2025-07-18,CUST-1008,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,2,139.00,0.05
+ORD-10228,2025-07-22,CUST-1052,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,1,139.00,0.10
+ORD-10229,2025-07-25,CUST-1004,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Latin America,1,429.00,0.15
+ORD-10230,2025-07-16,CUST-1026,PRD-301,Merino Wool Crew Sweater,Apparel,Asia-Pacific,2,128.00,0.15
+ORD-10231,2025-08-19,CUST-1007,PRD-102,NoiseCancel Studio Headphones,Electronics,Asia-Pacific,4,279.00,0.00
+ORD-10232,2025-08-06,CUST-1056,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,1,165.00,0.10
+ORD-10233,2025-08-10,CUST-1048,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,4,139.00,0.00
+ORD-10234,2025-08-21,CUST-1020,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,1,142.00,0.00
+ORD-10235,2025-08-06,CUST-1030,PRD-101,ProBook 14 Laptop,Electronics,Europe,2,1149.00,0.10
+ORD-10236,2025-08-25,CUST-1006,PRD-304,Canvas Utility Tote,Apparel,Europe,3,54.00,0.05
+ORD-10237,2025-08-22,CUST-1003,PRD-203,LED Architect Desk Lamp,Home & Office,Latin America,1,89.00,0.00
+ORD-10238,2025-08-09,CUST-1059,PRD-101,ProBook 14 Laptop,Electronics,North America,1,1149.00,0.00
+ORD-10239,2025-08-22,CUST-1004,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,4,142.00,0.15
+ORD-10240,2025-08-23,CUST-1004,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Latin America,1,42.00,0.20
+ORD-10241,2025-08-15,CUST-1031,PRD-404,Glass Storage Canister Set,Kitchen & Living,Europe,3,46.00,0.10
+ORD-10242,2025-08-25,CUST-1008,PRD-103,UltraWide 34 Monitor,Electronics,Asia-Pacific,2,549.00,0.05
+ORD-10243,2025-08-19,CUST-1004,PRD-202,Standing Desk Frame Dual,Home & Office,Asia-Pacific,2,489.00,0.00
+ORD-10244,2025-08-17,CUST-1014,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,1,165.00,0.05
+ORD-10246,2025-08-26,CUST-1009,PRD-101,ProBook 14 Laptop,Electronics,North America,3,1149.00,0.05
+ORD-10247,2025-08-12,CUST-1029,PRD-103,UltraWide 34 Monitor,Electronics,Europe,1,549.00,0.00
+ORD-10247,2025-08-12,CUST-1029,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,3,165.00,0.20
+ORD-10248,2025-08-14,CUST-1011,PRD-304,Canvas Utility Tote,Apparel,Asia-Pacific,1,54.00,0.10
+ORD-10249,08/18/2025,CUST-1004,PRD-304,Canvas Utility Tote,Apparel,Asia-Pacific,2,54.00,0.00
+ORD-10251,2025-08-27,CUST-1007,PRD-202,Standing Desk Frame Dual,Home & Office,Europe,1,489.00,0.10
+ORD-10251,2025-08-27,CUST-1007,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,4,139.00,0.15
+ORD-10252,2025-08-03,CUST-1003,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,1,279.00,0.00
+ORD-10253,2025-08-18,CUST-1007,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Asia-Pacific,1,142.00,0.15
+ORD-10253,2025-08-18,CUST-1007,PRD-301,Merino Wool Crew Sweater,Apparel,Asia-Pacific,2,128.00,0.10
+ORD-10254,2025-08-08,CUST-1009,PRD-203,LED Architect Desk Lamp,Home & Office,North America,1,89.00,0.00
+ORD-10256,2025-08-02,CUST-1061,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Latin America,1,142.00,0.00
+ORD-10257,2025-08-13,CUST-1006,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,1,89.00,0.10
+ORD-10259,2025-08-09,CUST-1006,PRD-303,Stretch Chino Trousers,Apparel,Europe,1,88.00,0.10
+ORD-10260,2025-08-09,CUST-1011,PRD-103,UltraWide 34 Monitor,Electronics,Europe,3,549.00,0.05
+ORD-10260,2025-08-09,CUST-1011,PRD-202,Standing Desk Frame Dual,Home & Office,Europe,1,489.00,0.00
+ORD-10261,2025-08-10,CUST-1059,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,3,139.00,0.10
+ORD-10264,2025-08-16,CUST-1015,PRD-302,All-Weather Commuter Jacket,Apparel,Asia-Pacific,4,215.00,0.00
+ORD-10265,2025-08-19,CUST-1046,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Asia-Pacific,1,168.00,0.00
+ORD-10267,2025-09-25,CUST-1040,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Latin America,1,165.00,0.10
+ORD-10268,2025-09-05,CUST-1030,PRD-404,Glass Storage Canister Set,Kitchen & Living,Europe,5,46.00,0.05
+ORD-10270,2025-09-21,CUST-1007,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Asia-Pacific,1,142.00,0.05
+ORD-10270,2025-09-21,CUST-1007,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Asia-Pacific,2,118.00,0.05
+ORD-10271,2025-09-01,CUST-1019,PRD-204,Classic Wooden Bookend Set,Home & Office,North America,1,34.00,0.10
+ORD-10271,2025-09-01,CUST-1019,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,4,46.00,0.00
+ORD-10272,2025-09-05,CUST-1007,PRD-303,Stretch Chino Trousers,Apparel,Europe,1,88.00,0.00
+ORD-10273,2025-09-13,CUST-1015,PRD-301,Merino Wool Crew Sweater,Apparel,North America,2,128.00,0.15
+ORD-10274,09/28/2025,CUST-1026,PRD-304,Canvas Utility Tote,Apparel,North America,2,54.00,0.00
+ORD-10275,2025-09-06,CUST-1003,PRD-302,All-Weather Commuter Jacket,Apparel,Asia-Pacific,2,215.00,0.15
+ORD-10276,2025-09-17,CUST-1054,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,1,168.00,0.00
+ORD-10277,2025-09-09,CUST-1051,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,5,215.00,0.05
+ORD-10277,2025-09-09,CUST-1051,PRD-101,ProBook 14 Laptop,Electronics,Europe,2,1149.00,0.00
+ORD-10278,2025-09-06,CUST-1021,PRD-504,Foam Recovery Roller,Sports & Outdoors,Europe,1,32.00,0.10
+ORD-10279,2025-09-23,CUST-1030,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,1,279.00,0.00
+ORD-10280,2025-09-20,CUST-1032,PRD-302,All-Weather Commuter Jacket,Apparel,Latin America,1,215.00,0.00
+ORD-10281,2025-09-16,CUST-1007,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Europe,2,429.00,0.10
+ORD-10282,2025-09-20,CUST-1009,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,1,49.00,0.00
+ORD-10285,2025-09-03,CUST-1011,PRD-302,All-Weather Commuter Jacket,Apparel,North America,3,215.00,0.00
+ORD-10286,2025-09-25,CUST-1003,PRD-203,LED Architect Desk Lamp,Home & Office,Latin America,2,89.00,0.00
+ORD-10287,2025-09-05,CUST-1008,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,1,429.00,0.00
+ORD-10288,2025-09-08,CUST-1030,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Europe,1,118.00,0.00
+ORD-10289,2025-09-11,CUST-1043,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.10
+ORD-10290,2025-09-20,CUST-1004,PRD-202,Standing Desk Frame Dual,Home & Office,North America,1,489.00,0.00
+ORD-10291,2025-09-11,CUST-1009,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,3,168.00,0.00
+ORD-10292,2025-09-26,CUST-1012,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,5,168.00,0.00
+ORD-10293,2025-09-01,CUST-1059,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Europe,3,118.00,0.15
+ORD-10294,2025-09-28,CUST-1036,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.00
+ORD-10295,2025-09-14,CUST-1035,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,2,165.00,0.05
+ORD-10296,2025-09-28,CUST-1028,PRD-303,Stretch Chino Trousers,Apparel,Europe,2,88.00,0.10
+ORD-10297,2025-09-03,CUST-1004,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,2,429.00,0.00
+ORD-10299,2025-09-04,CUST-1008,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,2,168.00,0.00
+ORD-10300,2025-09-15,CUST-1033,PRD-303,Stretch Chino Trousers,Apparel,Europe,5,88.00,0.05
+ORD-10301,2025-09-03,CUST-1004,PRD-301,Merino Wool Crew Sweater,Apparel,Latin America,1,128.00,0.00
+ORD-10301,2025-09-03,CUST-1004,PRD-302,All-Weather Commuter Jacket,Apparel,Latin America,1,215.00,0.00
+ORD-10302,2025-09-11,CUST-1002,PRD-101,ProBook 14 Laptop,Electronics,North America,3,1149.00,0.05
+ORD-10304,2025-09-18,CUST-1013,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,1,119.00,0.05
+ORD-10306,2025-09-23,CUST-1007,PRD-103,UltraWide 34 Monitor,Electronics,North America,2,549.00,0.10
+ORD-10307,2025-10-12,CUST-1010,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,2,165.00,0.05
+ORD-10308,2025-10-20,CUST-1012,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,2,118.00,0.10
+ORD-10309,2025-10-10,CUST-1054,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,1,215.00,0.00
+ORD-10310,2025-10-23,CUST-1005,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,1,168.00,0.00
+ORD-10311,2025-10-23,CUST-1054,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Latin America,1,429.00,0.00
+ORD-10311,2025-10-23,CUST-1054,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Latin America,2,165.00,0.15
+ORD-10312,2025-10-16,CUST-1004,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Asia-Pacific,2,142.00,0.00
+ORD-10313,2025-10-23,CUST-1042,PRD-101,ProBook 14 Laptop,Electronics,Europe,1,1149.00,0.00
+ORD-10313,2025-10-23,CUST-1042,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,1,89.00,0.05
+ORD-10314,2025-10-25,CUST-1017,PRD-204,Classic Wooden Bookend Set,Home & Office,Europe,3,34.00,0.00
+ORD-10315,2025-10-02,CUST-1032,PRD-305,Seasonal Linen Scarf,Apparel,Europe,2,38.00,0.00
+ORD-10315,2025-10-02,CUST-1032,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.00
+ORD-10316,2025-10-03,CUST-1014,PRD-203,LED Architect Desk Lamp,Home & Office,Latin America,1,89.00,0.10
+ORD-10317,2025-10-28,CUST-1029,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,3,49.00,0.05
+ORD-10317,2025-10-28,CUST-1029,PRD-202,Standing Desk Frame Dual,Home & Office,Europe,2,489.00,0.00
+ORD-10318,2025-10-10,CUST-1009,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,1,32.00,0.10
+ORD-10319,2025-10-02,CUST-1064,PRD-203,LED Architect Desk Lamp,Home & Office,Asia-Pacific,1,89.00,0.00
+ORD-10321,2025-10-03,CUST-1025,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Asia-Pacific,2,142.00,0.15
+ORD-10322,2025-10-19,CUST-1001,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Asia-Pacific,2,118.00,0.10
+ORD-10323,2025-10-26,CUST-1019,PRD-202,Standing Desk Frame Dual,Home & Office,North America,2,489.00,0.00
+ORD-10324,2025-10-18,CUST-1022,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,4,215.00,0.10
+ORD-10325,2025-10-21,CUST-1034,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Europe,1,429.00,0.20
+ORD-10325,2025-10-21,CUST-1034,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Europe,5,118.00,0.15
+ORD-10326,2025-10-10,CUST-1005,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Latin America,1,119.00,0.00
+ORD-10327,2025-10-21,CUST-1005,PRD-203,LED Architect Desk Lamp,Home & Office,North America,1,89.00,0.00
+ORD-10330,2025-10-16,CUST-1003,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,1,139.00,0.00
+ORD-10332,2025-10-20,CUST-1026,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,3,119.00,0.15
+ORD-10333,2025-10-15,CUST-1045,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,2,139.00,0.00
+ORD-10333,2025-10-15,CUST-1045,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,3,168.00,0.00
+ORD-10334,2025-10-08,CUST-1020,PRD-101,ProBook 14 Laptop,Electronics,Europe,3,1149.00,0.10
+ORD-10335,2025-10-17,CUST-1023,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.15
+ORD-10336,2025-10-16,CUST-1012,PRD-103,UltraWide 34 Monitor,Electronics,North America,2,549.00,0.20
+ORD-10337,2025-10-11,CUST-1004,PRD-303,Stretch Chino Trousers,Apparel,Asia-Pacific,2,88.00,0.00
+ORD-10338,2025-10-25,CUST-1003,PRD-202,Standing Desk Frame Dual,Home & Office,Europe,4,489.00,0.15
+ORD-10338,2025-10-25,CUST-1003,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,1,279.00,0.10
+ORD-10339,2025-10-14,CUST-1029,PRD-502,Insulated Hydration Flask,Sports & Outdoors,North America,1,42.00,0.00
+ORD-10340,2025-10-07,CUST-1062,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,2,168.00,0.15
+ORD-10341,2025-10-03,CUST-1009,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,1,89.00,0.00
+ORD-10342,2025-10-15,CUST-1024,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,1,32.00,0.10
+ORD-10344,2025-10-05,CUST-1031,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,3,139.00,0.00
+ORD-10345,2025-10-09,CUST-1019,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,North America,1,119.00,0.05
+ORD-10346,2025-10-16,CUST-1045,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,2,139.00,0.00
+ORD-10346,10/16/2025,CUST-1045,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,North America,1,168.00,0.15
+ORD-10347,2025-10-02,CUST-1016,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,3,279.00,0.10
+ORD-10348,2025-10-08,CUST-1013,PRD-103,UltraWide 34 Monitor,Electronics,Asia-Pacific,2,549.00,0.00
+ORD-10349,2025-10-02,CUST-1006,PRD-304,Canvas Utility Tote,Apparel,Asia-Pacific,1,54.00,0.05
+ORD-10350,2025-10-28,CUST-1009,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.05
+ORD-10351,2025-11-20,CUST-1008,PRD-202,Standing Desk Frame Dual,Home & Office,North America,2,489.00,0.05
+ORD-10352,11/05/2025,CUST-1001,PRD-303,Stretch Chino Trousers,Apparel,North America,2,88.00,0.10
+ORD-10353,2025-11-11,CUST-1001,PRD-301,Merino Wool Crew Sweater,Apparel,Europe,1,128.00,0.05
+ORD-10354,2025-11-16,CUST-1060,PRD-103,UltraWide 34 Monitor,Electronics,Latin America,1,549.00,0.15
+ORD-10355,2025-11-12,CUST-1015,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Asia-Pacific,1,142.00,0.10
+ORD-10356,2025-11-19,CUST-1002,PRD-301,Merino Wool Crew Sweater,Apparel,Europe,3,128.00,0.15
+ORD-10356,2025-11-19,CUST-1002,PRD-204,Classic Wooden Bookend Set,Home & Office,Europe,1,34.00,0.05
+ORD-10357,2025-11-07,CUST-1004,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,1,139.00,0.00
+ORD-10357,2025-11-07,CUST-1004,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,1,429.00,0.10
+ORD-10358,2025-11-15,CUST-1008,PRD-504,Foam Recovery Roller,Sports & Outdoors,North America,2,32.00,0.00
+ORD-10358,2025-11-15,CUST-1008,PRD-301,Merino Wool Crew Sweater,Apparel,North America,1,128.00,0.00
+ORD-10359,2025-11-12,CUST-1012,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,1,429.00,0.00
+ORD-10360,2025-11-24,CUST-1020,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,3,139.00,0.20
+ORD-10361,2025-11-27,CUST-1012,PRD-103,UltraWide 34 Monitor,Electronics,Europe,2,549.00,0.00
+ORD-10363,2025-11-28,CUST-1041,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.05
+ORD-10363,2025-11-28,CUST-1041,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,1,279.00,0.00
+ORD-10364,2025-11-06,CUST-1011,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Latin America,4,118.00,0.00
+ORD-10365,2025-11-08,CUST-1026,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,1,165.00,0.00
+ORD-10366,2025-11-07,CUST-1025,PRD-404,Glass Storage Canister Set,Kitchen & Living,Asia-Pacific,5,46.00,0.10
+ORD-10367,2025-11-18,CUST-1034,PRD-302,All-Weather Commuter Jacket,Apparel,North America,1,215.00,0.00
+ORD-10368,2025-11-08,CUST-1001,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Asia-Pacific,2,165.00,0.10
+ORD-10369,2025-11-06,CUST-1003,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,3,279.00,0.15
+ORD-10370,2025-11-26,CUST-1012,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Latin America,1,429.00,0.05
+ORD-10371,2025-11-23,CUST-1011,PRD-303,Stretch Chino Trousers,Apparel,Europe,4,88.00,0.05
+ORD-10373,2025-11-16,CUST-1002,PRD-101,ProBook 14 Laptop,Electronics,North America,2,1149.00,0.00
+ORD-10374,2025-11-07,CUST-1038,PRD-302,All-Weather Commuter Jacket,Apparel,North America,1,215.00,0.05
+ORD-10374,2025-11-07,CUST-1038,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,3,279.00,0.15
+ORD-10375,2025-11-03,CUST-1011,PRD-104,Mechanical Tactile Keyboard,Electronics,Latin America,1,139.00,0.00
+ORD-10376,2025-11-24,CUST-1058,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Asia-Pacific,1,119.00,0.10
+ORD-10377,2025-11-20,CUST-1035,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,1,429.00,0.10
+ORD-10378,2025-11-06,CUST-1030,PRD-304,Canvas Utility Tote,Apparel,Latin America,3,54.00,0.10
+ORD-10379,2025-11-06,CUST-1023,PRD-203,LED Architect Desk Lamp,Home & Office,Latin America,2,89.00,0.00
+ORD-10380,2025-11-11,CUST-1031,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,2,429.00,0.20
+ORD-10382,2025-11-23,CUST-1002,PRD-101,ProBook 14 Laptop,Electronics,North America,1,1149.00,0.10
+ORD-10382,2025-11-23,CUST-1002,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,4,279.00,0.05
+ORD-10383,2025-11-18,CUST-1011,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Asia-Pacific,2,168.00,0.10
+ORD-10384,2025-11-03,CUST-1036,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,1,139.00,0.00
+ORD-10385,2025-11-18,CUST-1057,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Latin America,4,42.00,0.10
+ORD-10386,2025-11-21,CUST-1005,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,1,139.00,0.00
+ORD-10386,2025-11-21,CUST-1005,PRD-302,All-Weather Commuter Jacket,Apparel,Asia-Pacific,2,215.00,0.10
+ORD-10387,2025-11-10,CUST-1009,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,1,46.00,0.00
+ORD-10388,2025-11-10,CUST-1040,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.00
+ORD-10389,2025-11-03,CUST-1016,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,2,165.00,0.10
+ORD-10390,2025-11-18,CUST-1012,PRD-201,Ergonomic Mesh Task Chair,Home & Office,North America,1,429.00,0.00
+ORD-10391,2025-11-08,CUST-1042,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.05
+ORD-10392,2025-11-19,CUST-1007,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.05
+ORD-10393,2025-11-16,CUST-1021,PRD-304,Canvas Utility Tote,Apparel,North America,4,54.00,0.10
+ORD-10394,2025-11-17,CUST-1037,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,4,139.00,0.00
+ORD-10395,2025-11-06,CUST-1061,PRD-305,Seasonal Linen Scarf,Apparel,Asia-Pacific,1,38.00,0.20
+ORD-10395,2025-11-06,CUST-1061,PRD-103,UltraWide 34 Monitor,Electronics,Asia-Pacific,3,549.00,0.00
+ORD-10396,2025-11-26,CUST-1002,PRD-302,All-Weather Commuter Jacket,Apparel,North America,3,215.00,0.05
+ORD-10398,2025-11-05,CUST-1005,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,4,139.00,0.05
+ORD-10400,2025-11-16,CUST-1021,PRD-304,Canvas Utility Tote,Apparel,Europe,2,54.00,0.10
+ORD-10401,2025-11-11,CUST-1028,PRD-204,Classic Wooden Bookend Set,Home & Office,North America,1,34.00,0.10
+ORD-10402,2025-11-09,CUST-1043,PRD-203,LED Architect Desk Lamp,Home & Office,Asia-Pacific,1,89.00,0.20
+ORD-10403,2025-11-27,CUST-1010,PRD-103,UltraWide 34 Monitor,Electronics,Asia-Pacific,1,549.00,0.00
+ORD-10404,2025-11-24,CUST-1016,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,2,279.00,0.00
+ORD-10405,2025-11-17,CUST-1012,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Asia-Pacific,1,168.00,0.00
+ORD-10406,2025-11-27,CUST-1002,PRD-303,Stretch Chino Trousers,Apparel,North America,1,88.00,0.10
+ORD-10406,11/27/2025,CUST-1002,PRD-202,Standing Desk Frame Dual,Home & Office,North America,2,489.00,0.00
+ORD-10407,2025-11-12,CUST-1017,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Europe,2,165.00,0.00
+ORD-10408,2025-11-09,CUST-1031,PRD-304,Canvas Utility Tote,Apparel,Europe,1,54.00,0.15
+ORD-10410,2025-12-17,CUST-1001,PRD-101,ProBook 14 Laptop,Electronics,Asia-Pacific,1,1149.00,0.00
+ORD-10411,2025-12-26,CUST-1001,PRD-301,Merino Wool Crew Sweater,Apparel,North America,2,128.00,0.10
+ORD-10412,2025-12-13,CUST-1044,PRD-301,Merino Wool Crew Sweater,Apparel,Europe,2,128.00,0.05
+ORD-10413,2025-12-22,CUST-1061,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Asia-Pacific,2,42.00,0.00
+ORD-10415,2025-12-23,CUST-1059,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,4,142.00,0.10
+ORD-10415,2025-12-23,CUST-1059,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,2,89.00,0.10
+ORD-10417,2025-12-24,CUST-1002,PRD-202,Standing Desk Frame Dual,Home & Office,Asia-Pacific,1,489.00,0.10
+ORD-10418,2025-12-21,CUST-1034,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Latin America,1,142.00,0.00
+ORD-10419,2025-12-18,CUST-1006,PRD-204,Classic Wooden Bookend Set,Home & Office,North America,1,34.00,0.10
+ORD-10420,2025-12-12,CUST-1007,PRD-302,All-Weather Commuter Jacket,Apparel,Asia-Pacific,1,215.00,0.05
+ORD-10421,2025-12-04,CUST-1016,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Asia-Pacific,1,42.00,0.15
+ORD-10423,2025-12-07,CUST-1010,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Latin America,1,118.00,0.15
+ORD-10424,2025-12-03,CUST-1017,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,1,119.00,0.00
+ORD-10424,2025-12-03,CUST-1017,PRD-102,NoiseCancel Studio Headphones,Electronics,Europe,1,279.00,0.10
+ORD-10426,2025-12-16,CUST-1012,PRD-303,Stretch Chino Trousers,Apparel,North America,4,88.00,0.10
+ORD-10426,2025-12-16,CUST-1012,PRD-101,ProBook 14 Laptop,Electronics,North America,1,1149.00,0.00
+ORD-10427,2025-12-08,CUST-1028,PRD-304,Canvas Utility Tote,Apparel,North America,2,54.00,0.00
+ORD-10427,2025-12-08,CUST-1028,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.00
+ORD-10429,2025-12-16,CUST-1011,PRD-304,Canvas Utility Tote,Apparel,North America,1,54.00,0.00
+ORD-10430,2025-12-07,CUST-1030,PRD-303,Stretch Chino Trousers,Apparel,Europe,3,88.00,0.00
+ORD-10430,2025-12-07,CUST-1030,PRD-503,Ultralight Daypack 22L,Sports & Outdoors,Europe,3,119.00,0.05
+ORD-10431,2025-12-02,CUST-1026,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.00
+ORD-10433,2025-12-17,CUST-1008,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,2,139.00,0.00
+ORD-10433,2025-12-17,CUST-1008,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,1,142.00,0.00
+ORD-10435,2025-12-02,CUST-1020,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Latin America,1,165.00,0.00
+ORD-10436,2025-12-04,CUST-1042,PRD-103,UltraWide 34 Monitor,Electronics,Europe,1,549.00,0.10
+ORD-10436,2025-12-04,CUST-1042,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,Europe,2,142.00,0.05
+ORD-10437,2025-12-09,CUST-1015,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,1,279.00,0.10
+ORD-10437,2025-12-09,CUST-1015,PRD-301,Merino Wool Crew Sweater,Apparel,North America,1,128.00,0.15
+ORD-10438,2025-12-01,CUST-1044,PRD-303,Stretch Chino Trousers,Apparel,Europe,5,88.00,0.00
+ORD-10438,2025-12-01,CUST-1044,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,Europe,1,118.00,0.00
+ORD-10439,2025-12-13,CUST-1060,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,North America,3,165.00,0.05
+ORD-10440,2025-12-04,CUST-1004,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,1,429.00,0.15
+ORD-10441,2025-12-19,CUST-1027,PRD-303,Stretch Chino Trousers,Apparel,North America,2,88.00,0.15
+ORD-10442,2025-12-24,CUST-1062,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,4,139.00,0.00
+ORD-10443,2025-12-21,CUST-1010,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Asia-Pacific,2,168.00,0.00
+ORD-10444,2025-12-28,CUST-1010,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,1,139.00,0.10
+ORD-10445,2025-12-22,CUST-1027,PRD-404,Glass Storage Canister Set,Kitchen & Living,North America,2,46.00,0.00
+ORD-10446,2025-12-17,CUST-1044,PRD-103,UltraWide 34 Monitor,Electronics,Asia-Pacific,3,549.00,0.00
+ORD-10447,2025-12-09,CUST-1002,PRD-304,Canvas Utility Tote,Apparel,North America,3,54.00,0.00
+ORD-10448,12/19/2025,CUST-1014,PRD-104,Mechanical Tactile Keyboard,Electronics,Asia-Pacific,5,139.00,0.10
+ORD-10449,2025-12-13,CUST-1012,PRD-103,UltraWide 34 Monitor,Electronics,Europe,5,549.00,0.05
+ORD-10449,2025-12-13,CUST-1012,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Europe,2,42.00,0.10
+ORD-10450,2025-12-11,CUST-1011,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.10
+ORD-10451,2025-12-23,CUST-1026,PRD-203,LED Architect Desk Lamp,Home & Office,Asia-Pacific,1,89.00,0.05
+ORD-10452,2025-12-18,CUST-1018,PRD-201,Ergonomic Mesh Task Chair,Home & Office,Asia-Pacific,1,429.00,0.10
+ORD-10452,2025-12-18,CUST-1018,PRD-402,Cast Iron Dutch Oven 5Qt,Kitchen & Living,Asia-Pacific,1,165.00,0.05
+ORD-10453,2025-12-28,CUST-1012,PRD-302,All-Weather Commuter Jacket,Apparel,Europe,1,215.00,0.00
+ORD-10454,2025-12-27,CUST-1027,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,2,118.00,0.20
+ORD-10455,2025-12-16,CUST-1001,PRD-305,Seasonal Linen Scarf,Apparel,Asia-Pacific,2,38.00,0.05
+ORD-10456,2025-12-06,CUST-1028,PRD-104,Mechanical Tactile Keyboard,Electronics,North America,1,139.00,0.05
+ORD-10457,2025-12-17,CUST-1048,PRD-203,LED Architect Desk Lamp,Home & Office,North America,1,89.00,0.20
+ORD-10458,2025-12-15,CUST-1037,PRD-403,Ceramic Knife Block 6pc,Kitchen & Living,North America,1,142.00,0.10
+ORD-10459,2025-12-23,CUST-1031,PRD-202,Standing Desk Frame Dual,Home & Office,Europe,2,489.00,0.10
+ORD-10459,2025-12-23,CUST-1031,PRD-502,Insulated Hydration Flask,Sports & Outdoors,Europe,1,42.00,0.10
+ORD-10460,2025-12-06,CUST-1017,PRD-104,Mechanical Tactile Keyboard,Electronics,Europe,3,139.00,0.05
+ORD-10462,2025-12-28,CUST-1013,PRD-304,Canvas Utility Tote,Apparel,North America,1,54.00,0.00
+ORD-10462,2025-12-28,CUST-1013,PRD-105,Legacy USB-C Hub Gen1,Electronics,North America,5,49.00,0.10
+ORD-10463,2025-12-02,CUST-1028,PRD-102,NoiseCancel Studio Headphones,Electronics,North America,1,279.00,0.05
+ORD-10466,2025-12-13,CUST-1012,PRD-302,All-Weather Commuter Jacket,Apparel,Latin America,5,215.00,0.00
+ORD-10467,2025-12-07,CUST-1024,PRD-203,LED Architect Desk Lamp,Home & Office,Asia-Pacific,4,89.00,0.10
+ORD-10468,2025-12-25,CUST-1022,PRD-202,Standing Desk Frame Dual,Home & Office,Asia-Pacific,1,489.00,0.20
+ORD-10468,2025-12-25,CUST-1022,PRD-301,Merino Wool Crew Sweater,Apparel,Asia-Pacific,5,128.00,0.10
+ORD-10469,2025-12-02,CUST-1013,PRD-501,Carbon Trail Running Shoes,Sports & Outdoors,Europe,1,168.00,0.05
+ORD-10471,2025-12-26,CUST-1021,PRD-302,All-Weather Commuter Jacket,Apparel,North America,2,215.00,0.20
+ORD-10472,2025-12-26,CUST-1018,PRD-103,UltraWide 34 Monitor,Electronics,North America,1,549.00,0.15
+ORD-10010,2025-01-13,CUST-1049,PRD-105,Legacy USB-C Hub Gen1,Electronics,Europe,3,49.00,0.05
+ORD-10039,2025-02-28,CUST-1012,PRD-203,LED Architect Desk Lamp,Home & Office,Europe,5,89.00,0.10
+ORD-10091,2025-03-09,CUST-1017,PRD-305,Seasonal Linen Scarf,Apparel,Europe,1,38.00,0.10
+ORD-10176,2025-06-21,CUST-1018,PRD-305,Seasonal Linen Scarf,Apparel,North America,2,38.00,0.00
+ORD-10289,2025-09-11,CUST-1043,PRD-401,Pour-Over Espresso Kettle,Kitchen & Living,North America,1,118.00,0.10
